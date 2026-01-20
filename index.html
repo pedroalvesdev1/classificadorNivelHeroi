@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- Diz qual "alfabeto" o site vai usar. -->
+    <meta charset="UTF-8">
+    <!-- Faz o site se adaptar ao tamanho da tela. -->
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <!-- Um recado especial para o navegador Internet Explorer (aquele antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!-- Esse faz o contrário: manda o site rodar como se fosse o Internet Explorer 7 (bem antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=7">
+    <!-- É um resumão do site. -->
+    <meta name="description" content="">
+    <!-- Uma lista de palavras-chave para ajudar o Google a entender sobre o que é o site. -->
+    <meta name="keywords" content="">
+    <!-- Diz quem criou o site. -->
+    <meta name="author" content="Pedro Alves">
+    <!-- Um recado para os robôs do Google. -->
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Classificador de nível de Herói</title>
+</head>
+
+<body>
+    <section>
+        <form method="get" id="formHero">
+            <label for="nameUser">Digite seu nome de usuário:</label><br>
+            <input type="text" name="nameUser" id="nameUser"><br><br>
+
+            <label for="quantXP">Digite sua quantidade de experiência (XP): </label><br>
+            <input type="number" value="1000" name="quantXP" id="quantXP">
+
+            <input onclick="classificarHeroi()" type="button" id="enviar" value="Classificar">
+        </form>
+
+        <div id="msg"></div>
+        <img src="" alt="" id="heroImage">
+    </section>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
